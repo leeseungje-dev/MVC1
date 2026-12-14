@@ -16,6 +16,8 @@
 				<input type="text" name="number1"><br>
 				<span>+</span><br>
 				<input type="text" name="number2"><br>
+				<span>+</span><br>
+				<input type="text" name="number3"><br>
 				<input id="btnPlus" type="button" value="=">
 			</form>
 		</div>
@@ -23,7 +25,7 @@
 		<script>
 			document.getElementById("btnPlus").addEventListener("click", function(){
 				let frm = document.getElementById("frm");
-				frm.action = '<c:out value="${contextPath}" escapeXml="false"/>/plus';
+				frm.action = '<c:out value="${contextPath}" escapeXml="true"/>/plus';
 				frm.method = 'post';
 				frm.submit();
 			});
